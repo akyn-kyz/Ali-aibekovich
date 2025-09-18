@@ -1,0 +1,71 @@
+.dastan, .adahan, .mirhat {
+    width: 300px;
+    height: 450px;
+    border: 1px inset black;
+    /* внешний отступ */
+    margin: 50px;
+    /* внутренний отступ */
+    padding: 20px;
+}
+img {
+    width: 250px;
+}
+.red, .green {
+    width: 40px;
+    height: 40px;
+    background-color: red;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+.div1 {
+    border: 2px solid blue;
+    /* бир катарга тизет */
+    display: flex;
+}
+.div2 {
+    display: flex;
+    justify-content: space-around;
+}
+.div3 {
+    border: 2px solid orange;
+    display: flex;
+    justify-content: space-between;
+}
+.div4 {
+    display: flex;
+    justify-content: space-evenly;
+}
+.div5 {
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+}
+.div6 {
+    display: flex;
+    justify-content: end;
+}
+.div7 {
+    display: flex;
+    justify-content: flex-start;
+}
+.images img {
+    width: 100px;
+}
+.images {
+    width: 700px;
+    height: 300px;
+    background-color: bisque;
+    border: 2px inset blue;
+    margin: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
